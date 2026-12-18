@@ -81,14 +81,14 @@ PDF candidates are built and measured as PDFs rather than estimated from source 
 
 No original image files for the previously reported 6.98 MB, 7 MB, or 3.6 MB regressions are included in this repository. Those exact cases still require the original files for real regression verification.
 
-## Build and Cloudflare Pages deployment
+## Build and Cloudflare Workers deployment
 
-The Astro build is static and writes to dist/. The repository's deploy script runs the build and calls Wrangler for the Pages project snugkbconverter:
+The Astro build is static and writes to dist/. The deploy script builds and uses Wrangler with the static assets configuration in wrangler.jsonc:
 
     npm run build
     npm run deploy
 
-npm run deploy requires Wrangler authentication and access to the intended Cloudflare account/project. The Pages project URL is https://snugkbconverter.pages.dev; keep it available as the deployment fallback.
+npm run deploy requires Wrangler authentication and access to the intended Cloudflare Workers project. In Workers Builds, use npm run build as the build command and npx wrangler deploy as the deploy command.
 
 ## Domain status and manual custom-domain setup
 
