@@ -16,8 +16,7 @@ const {
 	noIndex = false,
 } = Astro.props;
 const socialImage = new URL('/web-app-manifest-512x512.png', SITE_URL).href;
-const googleSiteVerification =
-	import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION?.trim() || 'd6Hclv7f6oLAfn8z8t09dlYMd-_zxq_-6rs2J0SnmKk';
+const googleSiteVerification = import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION?.trim();
 ---
 <!doctype html>
 <html lang="en">

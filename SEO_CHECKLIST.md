@@ -2,10 +2,9 @@
 
 ## Site identity and domain status
 
-- src/config/site.js is the single configured canonical origin: https://snugkb.dpdns.org, as requested for the production website.
-- The Cloudflare Pages deployment/fallback URL is https://snugkbconverter.pages.dev. It is not the configured canonical origin.
-- DNS and HTTPS for the requested hostname could not be verified from the deployment environment. Cloudflare Pages must have the custom domain associated with this project and the requested DNS record in place for the hostname to serve traffic.
-- Rebuilds use SITE_URL for canonical, social, schema, robots, and sitemap URLs. Keep this configuration aligned with the active production hostname.
+- Canonical origin: https://snugkbconverter.onkarpawar238.workers.dev.
+- Confirm the Worker route returns HTTP 200 before submitting the sitemap.
+- Configure Search Console verification for this URL-prefix property.
 
 Astro's site setting, canonical and social URLs, structured data, sitemap, and dynamic robots route derive from SITE_URL.
 

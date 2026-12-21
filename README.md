@@ -90,16 +90,6 @@ The Astro build is static and writes to dist/. The deploy script builds and uses
 
 npm run deploy requires Wrangler authentication and access to the intended Cloudflare Workers project. In Workers Builds, use npm run build as the build command and npx wrangler deploy as the deploy command.
 
-## Domain status and manual custom-domain setup
+## Production URL
 
-The configured canonical origin is https://snugkb.dpdns.org in src/config/site.js. DNS and HTTPS could not be confirmed from this environment. Cloudflare Pages must have this custom domain associated with the project, and the DNS provider must have the CNAME record requested by Cloudflare, before the hostname can serve the deployed site.
-
-To connect or verify the subdomain:
-
-1. In Cloudflare, open Workers & Pages → snugkbconverter → Custom domains → Set up a domain, and enter snugkb.dpdns.org.
-2. In the authoritative DNS controls for the DigitalPlat-managed name (or its delegated DNS provider), add the DNS record Cloudflare requests. Cloudflare's Pages instructions specify a CNAME for a custom subdomain pointing to the Pages project's exact *.pages.dev hostname. Associate the hostname with the Pages project in the dashboard; a DNS record by itself is not sufficient.
-3. Wait for Cloudflare to report the custom domain active and its HTTPS certificate ready. Verify https://snugkb.dpdns.org/ in a browser.
-4. The repository already uses this hostname for SITE_URL. After DNS is active, rebuild and inspect generated canonicals, Open Graph/Twitter URLs, JSON-LD, robots.txt, and sitemap URLs.
-5. Keep https://snugkbconverter.pages.dev available as a fallback.
-
-Do not change nameservers or DNS records without confirming the exact values in the DigitalPlat and Cloudflare dashboards. See [Cloudflare Pages custom domains](https://developers.cloudflare.com/pages/configuration/custom-domains/) and the [DigitalPlat FreeDomain DNS documentation](https://github.com/DigitalPlatDev/FreeDomain/tree/main/documents/tutorial/dns).
+Canonical origin: https://snugkbconverter.onkarpawar238.workers.dev. Check the Worker Domains tab if the URL returns error 1042. Configure PUBLIC_GOOGLE_SITE_VERIFICATION for this URL-prefix property in the build environment.

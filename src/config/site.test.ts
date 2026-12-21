@@ -3,7 +3,7 @@ import { INDEXABLE_PATHS, SITE_URL, isIndexablePath, isJpgResizerSeoEnabled } fr
 
 describe('site SEO configuration', () => {
 	it('uses one canonical production origin', () => {
-		expect(SITE_URL).toBe('https://snugkb.dpdns.org');
+		expect(SITE_URL).toBe('https://snugkbconverter.onkarpawar238.workers.dev');
 	});
 
 	it('allows only the selected content and SEO guide routes into the sitemap', () => {
