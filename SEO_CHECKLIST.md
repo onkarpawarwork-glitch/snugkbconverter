@@ -2,7 +2,7 @@
 
 ## Site identity and domain status
 
-- Canonical origin: https://snugkbconverter.onkarpawar238.workers.dev.
+- Canonical origin: https://filemint.onkarpawar238.workers.dev.
 - Confirm the Worker route returns HTTP 200 before submitting the sitemap.
 - Configure Search Console verification for this URL-prefix property.
 

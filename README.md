@@ -92,4 +92,4 @@ npm run deploy requires Wrangler authentication and access to the intended Cloud
 
 ## Production URL
 
-Canonical origin: https://snugkbconverter.onkarpawar238.workers.dev. Check the Worker Domains tab if the URL returns error 1042. Configure PUBLIC_GOOGLE_SITE_VERIFICATION for this URL-prefix property in the build environment.
+Canonical origin: https://filemint.onkarpawar238.workers.dev. Check the Worker Domains tab if the URL returns error 1042. Configure PUBLIC_GOOGLE_SITE_VERIFICATION for this URL-prefix property in the build environment.

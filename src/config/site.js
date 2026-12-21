@@ -1,4 +1,4 @@
-export const SITE_URL = 'https://snugkbconverter.onkarpawar238.workers.dev';
+export const SITE_URL = 'https://filemint.onkarpawar238.workers.dev';
 
 export const INDEXABLE_PATHS = new Set([
 	'/',
